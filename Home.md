@@ -4,4 +4,6 @@
 
 This functionality is something I sought and would have expected to find on the internet, to no avail. Consequently, I began this project.
 
+Enjoy!
+
 Visit the [Usage](usage) page.
