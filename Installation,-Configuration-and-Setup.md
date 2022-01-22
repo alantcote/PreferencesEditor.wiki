@@ -1,5 +1,3 @@
-# Installation, Configuration, and Setup
-
 Someday, there'll be a place to download the project artifacts from the internet.
 
 This project is not yet that mature.
