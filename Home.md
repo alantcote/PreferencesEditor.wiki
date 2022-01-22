@@ -6,4 +6,4 @@ This functionality is something I sought and would have expected to find on the 
 
 Enjoy!
 
-Visit the [Usage](usage) page.
+See the [Backlog](Backlog).
