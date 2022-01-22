@@ -6,4 +6,5 @@ This functionality is something I sought and would have expected to find on the 
 
 Enjoy!
 
-See the [Backlog](Backlog).
+* [Backlog](Backlog).
+* [Usage](Usage).
